@@ -4,7 +4,7 @@ Ovaj repozitorijum sadrži automatski End-to-End (E2E) test za [SauceDemo](https
 
 ## Tehnologije
 
-- **Framework:** [Playwright](https://playwright.dev/)
+- **Framework:** Playwright
 - **Jezik:** TypeScript
 
 ## Obuhvaćeni Test Scenario
